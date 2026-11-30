@@ -1,0 +1,13 @@
+terraform.tfvars.example
+
+# Copy this file to terraform.tfvars and replace with your environment values.
+# Never commit terraform.tfvars or credentials to version control.
+
+project_id     = "cymbal-bank-audit-project"
+auditor_member = "user:audit-reviewer@example.com"
+
+# Optional overrides (defaults match the lab specification)
+# role_id          = "CustomRole"
+# role_title       = "Audit Team Reviewer"
+# role_stage       = "GA"
+# role_permissions = ["firebase.clients.list", "firebasedatabase.instances.list"]
